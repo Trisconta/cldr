@@ -1,0 +1,14 @@
+### NOTE
+###	my local fork at `Trisconta` uses `master`, while main repo **unicode-org** uses `main` branch.
+
+# git remote add --fetch upstream-https https://github.com/unicode-org/cldr
+# git remote set-url --push upstream-https no_push
+#
+# git pull upstream-https main
+
+origin	git@github.com:Trisconta/cldr.git (fetch)
+origin	git@github.com:Trisconta/cldr.git (push)
+univ-old	git@github.com:UnivSchool/cldr.git (fetch)
+univ-old	git@github.com:UnivSchool/cldr.git (push)
+upstream-https	https://github.com/unicode-org/cldr (fetch)
+upstream-https	no_push (push)
